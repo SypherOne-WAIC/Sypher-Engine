@@ -1,0 +1,913 @@
+[
+  {
+    "name": "Main Camera",
+    "guid": "89ddd8a9493241238e64cf91b6d5ba09",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            0,
+            0
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Camera2D",
+        {
+          "orthographic_size": 270.0,
+          "culling_mask": 4294967295,
+          "background": "#17132b"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Ground",
+    "guid": "df557740f6e048f48f56c2ff6bdaedb1",
+    "tag": "Ground",
+    "layer": 1,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            500,
+            -215
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            2100,
+            80
+          ],
+          "color": "#514187",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": false,
+          "material_guid": "",
+          "size": [
+            2100,
+            80
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Platform",
+    "guid": "ddb06da65de4461dbb0377b2b72d18d0",
+    "tag": "Untagged",
+    "layer": 1,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            -235,
+            -90
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            170,
+            22
+          ],
+          "color": "#9874ff",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": false,
+          "material_guid": "",
+          "size": [
+            170,
+            22
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Bounce",
+    "guid": "01cbb9da60b64e2ca2625104a3040004",
+    "tag": "Untagged",
+    "layer": 1,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            -30,
+            -157
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            90,
+            36
+          ],
+          "color": "#2ed8af",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": false,
+          "material_guid": "02c7dd8ee6b146d0b3e81c7a8bd80ad8",
+          "size": [
+            90,
+            36
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Pendulum",
+    "guid": "da8b823f4aef4f80b268623e7f6e6e4e",
+    "tag": "Untagged",
+    "layer": 1,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            240,
+            60
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            42,
+            120
+          ],
+          "color": "#ba79ed",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": false,
+          "material_guid": "",
+          "size": [
+            42,
+            120
+          ]
+        }
+      ],
+      [
+        "Rigidbody2D",
+        {
+          "body_type": "Dynamic",
+          "mass": 1.0,
+          "gravity_scale": 1.0,
+          "linear_drag": 0.0,
+          "freeze_rotation": false,
+          "interpolate": true
+        }
+      ],
+      [
+        "HingeJoint2D",
+        {
+          "target": "",
+          "anchor": [
+            0,
+            96
+          ],
+          "connected_anchor": [
+            180,
+            150
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Player",
+    "guid": "6d3883522d7940b7a91a59004c8b4cbb",
+    "tag": "Player",
+    "layer": 2,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 3,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            -320,
+            -30
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            36,
+            48
+          ],
+          "color": "#fdfbff",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": false,
+          "material_guid": "02c7dd8ee6b146d0b3e81c7a8bd80ad8",
+          "size": [
+            36,
+            48
+          ]
+        }
+      ],
+      [
+        "Rigidbody2D",
+        {
+          "body_type": "Dynamic",
+          "mass": 1.0,
+          "gravity_scale": 1.0,
+          "linear_drag": 0.0,
+          "freeze_rotation": true,
+          "interpolate": true
+        }
+      ],
+      [
+        "AudioSource",
+        {
+          "clip_guid": "d22e153de22848e3a91167dad834eb17",
+          "volume": 0.5,
+          "loop": false,
+          "play_on_awake": false
+        }
+      ],
+      [
+        "Script",
+        {
+          "script_guid": "1a2651ea2f584aa0819d953930d1d494",
+          "values": {}
+        }
+      ],
+      [
+        "Script",
+        {
+          "script_guid": "a36215d134f343839a1f6ceca57aeffd",
+          "values": {}
+        }
+      ]
+    ]
+  },
+  {
+    "name": "PickupOrb",
+    "guid": "39184b704d38431a9ad6bccc2c812001",
+    "tag": "Pickup",
+    "layer": 3,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 2,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            105,
+            -128
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Circle",
+        {
+          "size": [
+            26,
+            26
+          ],
+          "color": "#ffd653",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "CircleCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": true,
+          "material_guid": "",
+          "radius": 13
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Spawn Zone",
+    "guid": "89540887b1704e34bd9aae1ef91056a5",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [
+      {
+        "event": "OnPressed",
+        "target": "89540887b1704e34bd9aae1ef91056a5",
+        "input": "PlayAnimation",
+        "value": "Pulse",
+        "delay": 0.0
+      }
+    ],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            420,
+            -105
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            200,
+            140
+          ],
+          "color": "#554395",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": true,
+          "material_guid": "",
+          "size": [
+            200,
+            140
+          ]
+        }
+      ],
+      [
+        "Script",
+        {
+          "script_guid": "ab6a688844724acfa9a1fe32d76d9c92",
+          "values": {
+            "prefab": "9950925828e14e51a2a01cdf8a4b8477"
+          }
+        }
+      ],
+      [
+        "AnimationPlayer",
+        {
+          "clips": {
+            "Pulse": {
+              "property": "local_scale.y",
+              "keys": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0.18,
+                  0.8
+                ],
+                [
+                  0.4,
+                  1
+                ]
+              ]
+            }
+          },
+          "autoplay": ""
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Door Trigger",
+    "guid": "82db5d485e924e80bc8263efb6a0d279",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [
+      {
+        "event": "OnTriggerEnter",
+        "target": "32c471d913f84a19a4d26e0573f0c6ac",
+        "input": "PlayAnimation",
+        "value": "Open",
+        "delay": 0.08
+      },
+      {
+        "event": "OnTriggerEnter",
+        "target": "32c471d913f84a19a4d26e0573f0c6ac",
+        "input": "PlaySound",
+        "value": "",
+        "delay": 0.0
+      }
+    ],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            720,
+            -155
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            100,
+            40
+          ],
+          "color": "#38bcce",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": true,
+          "material_guid": "",
+          "size": [
+            100,
+            40
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Door",
+    "guid": "32c471d913f84a19a4d26e0573f0c6ac",
+    "tag": "Untagged",
+    "layer": 1,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            885,
+            -55
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Square",
+        {
+          "size": [
+            46,
+            240
+          ],
+          "color": "#fa6585",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "BoxCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": false,
+          "material_guid": "",
+          "size": [
+            46,
+            240
+          ]
+        }
+      ],
+      [
+        "AnimationPlayer",
+        {
+          "clips": {
+            "Open": {
+              "property": "local_position.y",
+              "keys": [
+                [
+                  0,
+                  -55
+                ],
+                [
+                  0.6,
+                  205
+                ]
+              ]
+            }
+          },
+          "autoplay": ""
+        }
+      ],
+      [
+        "AudioSource",
+        {
+          "clip_guid": "d22e153de22848e3a91167dad834eb17",
+          "volume": 0.5,
+          "loop": false,
+          "play_on_awake": false
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Canvas",
+    "guid": "388ad67f8d4141d69a2f8b733d787905",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            0,
+            0
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Canvas",
+        {
+          "mode": "ScreenSpaceOverlay",
+          "size": [
+            800,
+            450
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Score",
+    "guid": "34589991bb92484bae9e39d9ea913efc",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": "388ad67f8d4141d69a2f8b733d787905",
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            0,
+            0
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "RectTransform",
+        {
+          "anchor_min": [
+            0,
+            1
+          ],
+          "anchor_max": [
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            1
+          ],
+          "anchored_position": [
+            12,
+            -12
+          ],
+          "size_delta": [
+            110,
+            38
+          ]
+        }
+      ],
+      [
+        "UIText",
+        {
+          "text": "Orbs: 0",
+          "color": "#ffffff",
+          "font_size": 16,
+          "alignment": "Center"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Controls",
+    "guid": "339abba11e584672b89f71f221e1c64e",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": "388ad67f8d4141d69a2f8b733d787905",
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            0,
+            0
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "RectTransform",
+        {
+          "anchor_min": [
+            0.5,
+            0
+          ],
+          "anchor_max": [
+            0.5,
+            0
+          ],
+          "pivot": [
+            0.5,
+            0
+          ],
+          "anchored_position": [
+            0,
+            8
+          ],
+          "size_delta": [
+            440,
+            38
+          ]
+        }
+      ],
+      [
+        "UIText",
+        {
+          "text": "A/D: move    Space: jump    E: orb in zone    R: restart",
+          "color": "#ffffff",
+          "font_size": 16,
+          "alignment": "Center"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "Restart",
+    "guid": "c06426b47fe14a968e233d913a45a444",
+    "tag": "Untagged",
+    "layer": 0,
+    "active_self": true,
+    "parent": "388ad67f8d4141d69a2f8b733d787905",
+    "sorting_layer": "Default",
+    "order": 0,
+    "is_clone": false,
+    "outputs": [
+      {
+        "event": "OnPressed",
+        "target": "6d3883522d7940b7a91a59004c8b4cbb",
+        "input": "Restart",
+        "value": "",
+        "delay": 0.0
+      }
+    ],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            0,
+            0
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "RectTransform",
+        {
+          "anchor_min": [
+            1,
+            1
+          ],
+          "anchor_max": [
+            1,
+            1
+          ],
+          "pivot": [
+            1,
+            1
+          ],
+          "anchored_position": [
+            -12,
+            -12
+          ],
+          "size_delta": [
+            110,
+            38
+          ]
+        }
+      ],
+      [
+        "UIButton",
+        {
+          "text": "Restart",
+          "color": "#ffffff",
+          "font_size": 16,
+          "alignment": "Center",
+          "normal": "#7B2CFF",
+          "hover": "#905aff",
+          "pressed": "#5023ad",
+          "on_click": "OnPressed",
+          "texture_guid": ""
+        }
+      ]
+    ]
+  }
+]

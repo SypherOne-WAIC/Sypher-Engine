@@ -1,0 +1,54 @@
+[
+  {
+    "name": "PickupOrb",
+    "guid": "39184b704d38431a9ad6bccc2c812001",
+    "tag": "Pickup",
+    "layer": 3,
+    "active_self": true,
+    "parent": null,
+    "sorting_layer": "Default",
+    "order": 2,
+    "is_clone": false,
+    "outputs": [],
+    "components": [
+      [
+        "Transform",
+        {
+          "local_position": [
+            0,
+            0
+          ],
+          "local_rotation": 0.0,
+          "local_scale": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        "Circle",
+        {
+          "size": [
+            26,
+            26
+          ],
+          "color": "#ffd653",
+          "texture_guid": "",
+          "flip_x": false
+        }
+      ],
+      [
+        "CircleCollider2D",
+        {
+          "offset": [
+            0,
+            0
+          ],
+          "is_trigger": true,
+          "material_guid": "",
+          "radius": 13
+        }
+      ]
+    ]
+  }
+]

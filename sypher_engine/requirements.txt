@@ -1,0 +1,5 @@
+PySide6>=6.8,<7
+pymunk>=7.1,<8
+pygame>=2.6
+setuptools==75.8.0; python_version < "3.14"
+pyinstaller>=6.11
